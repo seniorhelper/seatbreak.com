@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SeatBreak: Seated VR Escape Rooms for Meta Quest</title>
+<title>SeatBreak: Free Seated VR Escape Rooms for Meta Quest</title>
 <meta name="description" content="Free seated VR escape rooms in the Meta Quest browser, from kid-easy to a timed expert vault. No install, no ads, no accounts. Play by hand, controller or gaze.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://www.seatbreak.com/">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
-<meta property="og:site_name" content="SeatBreak"><meta property="og:locale" content="en_US"><meta property="og:type" content="website"><meta property="og:title" content="SeatBreak: Seated VR Escape Rooms for Meta Quest"><meta property="og:description" content="Free seated VR escape rooms in the Meta Quest browser, from kid-easy to a timed expert vault. No install, no ads, no accounts. Play by hand, controller or gaze."><meta property="og:url" content="https://www.seatbreak.com/"><meta property="og:image" content="https://www.seatbreak.com/social.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="SeatBreak: seated VR escape rooms for Meta Quest"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="SeatBreak: Seated VR Escape Rooms for Meta Quest"><meta name="twitter:description" content="Free seated VR escape rooms in the Meta Quest browser, from kid-easy to a timed expert vault. No install, no ads, no accounts. Play by hand, controller or gaze."><meta name="twitter:image" content="https://www.seatbreak.com/social.png"><meta name="twitter:image:alt" content="SeatBreak: seated VR escape rooms for Meta Quest">
+<meta property="og:site_name" content="SeatBreak"><meta property="og:locale" content="en_US"><meta property="og:type" content="website"><meta property="og:title" content="SeatBreak: Free Seated VR Escape Rooms for Meta Quest"><meta property="og:description" content="Free seated VR escape rooms in the Meta Quest browser, from kid-easy to a timed expert vault. No install, no ads, no accounts. Play by hand, controller or gaze."><meta property="og:url" content="https://www.seatbreak.com/"><meta property="og:image" content="https://www.seatbreak.com/social.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="SeatBreak: seated VR escape rooms for Meta Quest"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="SeatBreak: Free Seated VR Escape Rooms for Meta Quest"><meta name="twitter:description" content="Free seated VR escape rooms in the Meta Quest browser, from kid-easy to a timed expert vault. No install, no ads, no accounts. Play by hand, controller or gaze."><meta name="twitter:image" content="https://www.seatbreak.com/social.png"><meta name="twitter:image:alt" content="SeatBreak: seated VR escape rooms for Meta Quest">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#070818">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
@@ -40,12 +40,11 @@
     "width": 512,
     "height": 512
    },
-   "email": "zach@eyetoad.com",
    "contactPoint": {
     "@type": "ContactPoint",
     "contactType": "customer support",
-    "email": "zach@eyetoad.com",
     "telephone": "+1-800-481-8638",
+    "url": "https://www.seatbreak.com/contact/",
     "availableLanguage": "English"
    }
   },
@@ -62,7 +61,7 @@
    "@id": "https://www.seatbreak.com/#game",
    "name": "SeatBreak",
    "url": "https://www.seatbreak.com/",
-   "description": "SeatBreak is a free seated VR escape-room game that runs in the Meta Quest browser with no install, and also plays on a normal screen. Twelve rooms, played with bare hands, controllers or gaze.",
+   "description": "SeatBreak is a free seated VR escape-room game that runs in the Meta Quest browser with no install, and also plays on a normal screen. Thirteen rooms (twelve open now), played with bare hands, controllers or gaze.",
    "genre": [
     "Escape room",
     "Puzzle",
@@ -79,7 +78,7 @@
    "isAccessibleForFree": true,
    "audience": {
     "@type": "PeopleAudience",
-    "suggestedMinAge": 5
+    "suggestedMinAge": 10
    },
    "image": "https://www.seatbreak.com/social.png",
    "offers": {
@@ -107,6 +106,7 @@
   #overlay { position:fixed; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:24px; text-align:center;
     background: radial-gradient(ellipse at 50% 35%, rgba(40,30,90,.55), rgba(4,5,12,.88) 70%); backdrop-filter: blur(3px); transition: opacity .4s; z-index:10; }
   #overlay.hidden { opacity:0; pointer-events:none; }
+  .heart-line{margin-top:8px;font-size:13px}.heart{display:inline-block;color:#ff2d55;animation:hb 1.4s ease-in-out infinite}@keyframes hb{0%,100%{transform:scale(1)}15%{transform:scale(1.3)}30%{transform:scale(1)}45%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.heart{animation:none}}
   .kicker { font-weight:800; letter-spacing:.18em; font-size:13px; color:var(--cyan); text-transform:uppercase; margin-bottom:10px; }
   h1 { margin:0; font-size: clamp(34px, 7vw, 68px); font-weight:900; line-height:1.02; letter-spacing:-.02em;
     background: linear-gradient(90deg, #e9fbff, var(--cyan) 45%, var(--pink)); -webkit-background-clip:text; background-clip:text; color:transparent; }
@@ -145,7 +145,7 @@
 <div id="overlay">
   <div class="kicker">Seated · Hands-free · No install</div>
   <h1>SeatBreak</h1>
-  <div class="line">Eleven escape rooms you solve from your chair. Lean to move, poke to play.</div>
+  <div class="line">Twelve escape rooms you solve from your chair. Lean to move, poke to play.</div>
   <div class="modes" role="group" aria-label="Play mode">
     <button class="chip" data-mode="chair">Chair</button>
     <button class="chip" data-mode="recliner">Recliner</button>
@@ -163,7 +163,7 @@
     <span class="tier" style="color:#ff2050">EXPERT · Timed vault</span>
   </div>
   <div class="note">In VR: lean to glide, or point at the floor and pinch. Poke things with a finger, pinch to grab, or just look at anything for a moment. On a screen: drag to look, click to use, W A S D to move.</div>
-  <nav id="legal" aria-label="About SeatBreak"><a href="mission">Our mission</a> · <a href="contact">Contact</a> · <a href="privacy">Privacy</a><div>© 2026 Zachary Tye Wennstedt · Madwackd.ai Studios</div></nav>
+  <nav id="legal" aria-label="About SeatBreak"><a href="/rooms/">All 12 rooms</a> · <a href="/play-guide/">How to play</a> · <a href="/schools/">Schools</a> · <a href="/venues/">Venues</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a><div>© 2026 Zachary Tye Wennstedt · Madwackd.ai Studios</div><div class="heart-line"><span class="heart" aria-hidden="true">&#10084;</span> <a href="https://eyetoad.com/">Need a website?</a></div></nav>
 </div>
 <div id="help">Drag to look · Click to use · W A S D move · Q / E turn · H hint · M more · T ask Bolt</div>
 <script>if (matchMedia('(pointer: coarse)').matches) document.getElementById('help').textContent = 'Drag to look · Tap things to use them';</script>
@@ -172,7 +172,7 @@
 <script type="importmap">
 { "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
 </script>
-<script type="module" src="js/engine.js?v=13"></script>
+<script type="module" src="js/engine.js?v=14"></script>
 <noscript>
 <main id="nojs">
 <h2>What is SeatBreak?</h2>
@@ -187,17 +187,18 @@
 </ol>
 <h2>What rooms can I play?</h2>
 <ul>
-<li><strong>Toy Workshop</strong> (Easy, ages 10+): Find three missing shapes to unlock the toy door, with shapes and counting along the way.</li>
-<li><strong>The Fun House</strong> (Easy, ages 10+): A carnival room where you ring, drum and splat your way to the stuck exit lever. Teaches rhythm and colour mixing.</li>
-<li><strong>Star Observatory</strong> (Medium, ages 10+): Bring the lights back on, then read the planets and stars to find the exit code.</li>
-<li><strong>The Mind Bender</strong> (Medium, ages 10+): An illusion gallery with two paintings you can step into: a pencil-drawing world and an op-art colour tunnel.</li>
-<li><strong>The Goo Lab</strong> (Medium, ages 10+): Squish, mould, mix and stretch slime and colour to unstick the exit hatch.</li>
-<li><strong>The Sunken Lab</strong> (Medium, ages 10+): Escape a filling test tank on a raft before your 15 minutes of air run out. Buoyancy and measuring.</li>
-<li><strong>Clockwork Library</strong> (Hard, ages 13+): A logic chain of gears, bells, clocks and a safe in a locked library.</li>
-<li><strong>The Grand Illusion</strong> (Hard, ages 12+): Chained to a chair with three padlocks, you solve riddles to open each lock and gain more slack.</li>
-<li><strong>The Laser Attic</strong> (Hard, ages 12+): Use light and mirrors in an inventor&#x27;s attic to find the way out through the roof hatch.</li>
-<li><strong>Zero Hour Vault</strong> (Expert, timed): A 20-minute timed vault: restore power, crack the codeword and open the vault.</li>
-<li><strong>The Magic House</strong> (Ages 10+): Four illusionist ranks, from Apprentice to Grand Illusionist, built on real stage-magic principles.</li>
+<li><strong><a href="/rooms/toy-workshop/">Toy Workshop</a></strong> (Easy, ages 10+): Find three missing shapes to unlock the toy door, with shapes and counting along the way.</li>
+<li><strong><a href="/rooms/fun-house/">The Fun House</a></strong> (Easy, ages 10+): A carnival room where you ring, drum and splat your way to the stuck exit lever. Teaches rhythm and color mixing.</li>
+<li><strong><a href="/rooms/star-observatory/">Star Observatory</a></strong> (Medium, ages 10+): Bring the lights back on, then read the planets and stars to find the exit code.</li>
+<li><strong><a href="/rooms/mind-bender/">The Mind Bender</a></strong> (Medium, ages 10+): An illusion gallery with two paintings you can step into: a pencil-drawing world and an op-art color tunnel.</li>
+<li><strong><a href="/rooms/goo-lab/">The Goo Lab</a></strong> (Medium, ages 10+): Squish, mold, mix and stretch slime and color to unstick the exit hatch.</li>
+<li><strong><a href="/rooms/sunken-lab/">The Sunken Lab</a></strong> (Medium, ages 10+): Escape a filling test tank on a raft before your 15 minutes of air run out. Buoyancy and measuring.</li>
+<li><strong><a href="/rooms/midnight-greenhouse/">The Midnight Greenhouse</a></strong> (Medium, ages 10+): Wake up a greenhouse at night and let the plants open the hive door. Flytraps, vines, tree rings and bee vision.</li>
+<li><strong><a href="/rooms/clockwork-library/">Clockwork Library</a></strong> (Hard, ages 13+): A logic chain of gears, bells, clocks and a safe in a locked library.</li>
+<li><strong><a href="/rooms/grand-illusion/">The Grand Illusion</a></strong> (Hard, ages 12+): Chained to a chair with three padlocks, you solve riddles to open each lock and gain more slack.</li>
+<li><strong><a href="/rooms/laser-attic/">The Laser Attic</a></strong> (Hard, ages 12+): Use light and mirrors in an inventor&#x27;s attic to find the way out through the roof hatch.</li>
+<li><strong><a href="/rooms/zero-hour-vault/">Zero Hour Vault</a></strong> (Expert, ages 13+, timed): A 20-minute timed vault: restore power, crack the codeword and open the vault.</li>
+<li><strong><a href="/rooms/magic-house/">The Magic House</a></strong> (Ages 10+): Four illusionist ranks, from Apprentice to Grand Illusionist, built on real stage-magic principles.</li>
 <li><strong>The Neon Road</strong> (Ages 10+): A recliner ride through a neon world with visual-sense challenges. Coming soon.</li>
 </ul>
 <h2>What are the controls?</h2>
@@ -207,8 +208,8 @@
 <h2>Does it collect data?</h2>
 <p>No. There are no ads, no accounts and no trackers. Progress is stored only on your own device.</p>
 <h2>Who made it?</h2>
-<p>Zachary Tye Wennstedt, Madwackd.ai Studios. All art, music and sound are original. Contact: <a href="mailto:zach@eyetoad.com">zach@eyetoad.com</a>, 1-800-481-8638.</p>
-<p><a href="play-guide">How to play and FAQ</a> · <a href="about">About</a> · <a href="mission">Our mission</a> · <a href="contact">Contact</a> · <a href="privacy">Privacy</a></p>
+<p>Zachary Tye Wennstedt, Madwackd.ai Studios. All art, music and sound are original. Contact: 1-800-481-8638 or the <a href="/contact/">contact page</a>.</p>
+<p><a href="/rooms/">All rooms</a> · <a href="/play-guide/">How to play and FAQ</a> · <a href="/seated-vr-escape-rooms/">Seated VR guide</a> · <a href="/schools/">Schools</a> · <a href="/venues/">Venues</a> · <a href="/about/">About</a> · <a href="/mission/">Our mission</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></p>
 </main>
 </noscript>
 </body>
