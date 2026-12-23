@@ -50,7 +50,7 @@
     awake: () => !asleep() && !good(),
     /** say(text) = the game's own message line, session = the running headset session or null. In VR the message shows first, then the headset view closes. */
     ask(say, session) {
-      const show = () => panel('This ' + D.part + ' is in the VR pass', D.demo + ' is free to play. One pass opens all of ' + D.name + ' and our other VR games. Playing with a grown-up? You can ask them to unlock it.');
+      const show = () => panel('This ' + D.part + ' is in the VR pass', 'Free to play: ' + D.demo + '. One pass opens all of ' + D.name + ' and our other VR games. Playing with a grown-up? You can ask them to unlock it.');
       if (!session) { if (!(box && box.open)) show(); return; }
       if (session.vrpassEnding) return; session.vrpassEnding = true;
       try { say && say('This ' + D.part + ' is in the VR pass. Opening the unlock page...'); } catch {}
