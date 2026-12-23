@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="SeatBreak"><meta property="og:locale" content="en_US"><meta property="og:type" content="website"><meta property="og:title" content="SeatBreak: Seated VR Escape Rooms for Meta Quest"><meta property="og:description" content="Free seated VR escape rooms in the Meta Quest browser, from kid-easy to a timed expert vault. No install, no ads, no accounts. Play by hand, controller or gaze."><meta property="og:url" content="https://www.seatbreak.com/"><meta property="og:image" content="https://www.seatbreak.com/social.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="SeatBreak: seated VR escape rooms for Meta Quest"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="SeatBreak: Seated VR Escape Rooms for Meta Quest"><meta name="twitter:description" content="Free seated VR escape rooms in the Meta Quest browser, from kid-easy to a timed expert vault. No install, no ads, no accounts. Play by hand, controller or gaze."><meta name="twitter:image" content="https://www.seatbreak.com/social.png"><meta name="twitter:image:alt" content="SeatBreak: seated VR escape rooms for Meta Quest">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#070818">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://vra-pass.pages.dev; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <noscript><style>html,body{height:auto;overflow:auto}#app,.modes,.ctas,.scan{display:none}#overlay{position:static;min-height:0;padding:32px 16px 8px;backdrop-filter:none}#nojs{max-width:760px;margin:0 auto;padding:8px 16px 48px;color:#eef3ff;font:17px/1.65 system-ui,sans-serif}#nojs h2{margin:1.4em 0 .4em;font-size:24px}#nojs a{color:#8fe9ff}#nojs li{margin:.3em 0}</style></noscript>
 <script type="application/ld+json">
@@ -172,7 +172,8 @@
 <script type="importmap">
 { "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
 </script>
-<script type="module" src="js/engine.js?v=13"></script>
+<script src="js/pass-lock.js?v=1"></script>
+<script type="module" src="js/engine.js?v=13.1"></script>
 <noscript>
 <main id="nojs">
 <h2>What is SeatBreak?</h2>

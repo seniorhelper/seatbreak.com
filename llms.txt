@@ -28,9 +28,9 @@
 
 ## For agents
 
-- SeatBreak is a consumer game website. It offers a playable game, written information and a contact form. It has no API, no login, no purchases and no data feed.
+- SeatBreak is a consumer game website. It offers a playable game, written information and a contact form. It has no API, no login, no in-game purchases and no data feed.
 - Playing in VR requires a WebXR-capable browser such as Meta Quest Browser. The game is a visual, interactive 3D experience, so a text-only agent cannot play it. The pages above contain the same facts in plain text.
-- The game is free today. Progress is stored only in the player's own browser. Nothing is sent to a server while playing.
+- Every room is free until midnight Mountain Time on December 31, 2026. After that the Toy Workshop stays free, and the other rooms open with the VR All-Access Pass. There are no ads. Progress is stored only in the player's own browser.
 - To get in touch with the maker, use zach@eyetoad.com or 1-800-481-8638, or the contact page.
 - Sitemap: https://www.seatbreak.com/sitemap.xml
 
